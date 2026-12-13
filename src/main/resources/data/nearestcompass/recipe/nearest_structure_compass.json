@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    { "item": "minecraft:compass" },
+    { "item": "minecraft:ender_eye" }
+  ],
+  "result": { "id": "nearestcompass:nearest_structure_compass" }
+}

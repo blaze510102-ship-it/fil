@@ -1,0 +1,7 @@
+{
+  "item.nearestcompass.nearest_structure_compass": "Nearest Structure Compass",
+  "message.nearestcompass.found": "Nearest structure: %s (%s blocks)",
+  "message.nearestcompass.tracking": "Heading to %s (%s blocks away). Sneak + right click to skip it.",
+  "message.nearestcompass.visited": "Visited %s! Looking for the next one...",
+  "message.nearestcompass.none": "No new structures found nearby."
+}

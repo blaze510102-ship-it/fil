@@ -1,0 +1,7 @@
+{
+  "item.nearestcompass.nearest_structure_compass": "Brújula de estructuras cercanas",
+  "message.nearestcompass.found": "Estructura más cercana: %s (%s bloques)",
+  "message.nearestcompass.tracking": "Yendo a %s (a %s bloques). Agáchate + clic derecho para saltarla.",
+  "message.nearestcompass.visited": "¡%s visitada! Buscando la siguiente...",
+  "message.nearestcompass.none": "No se encontraron estructuras nuevas cerca."
+}
